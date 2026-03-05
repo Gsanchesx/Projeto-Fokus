@@ -18,7 +18,7 @@ Para construir este projeto, utilizei diversos métodos fundamentais do JavaScri
 * Áudio Dinâmico: Controle de reprodução e pausa de arquivos de áudio através da API `Audio()`.
 * Formatação de Dados: Uso do objeto `Date` para transformar segundos brutos no formato visual `MM:SS`.
 
-# 🛠️ Tecnologias utilizadas
+# 🛠️ Tecnologias Utilizadas
 - HTML5
 - CSS3
 - JavaScript
