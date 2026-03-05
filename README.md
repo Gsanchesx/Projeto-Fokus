@@ -1,6 +1,6 @@
 # 🕒 Projeto Focus - Timer de Produtividade
 
-Este projeto é uma aplicação de gerenciamento de tempo baseada na técnica Pomodoro, desenvolvida durante a formação de JavaScript da **Alura**. O foco principal foi a criação de uma interface dinâmica e funcional utilizando manipulação de DOM.
+Este projeto é uma aplicação de gerenciamento de tempo baseada na técnica Pomodoro, desenvolvida durante a formação de JavaScript da Alura. O foco principal foi a criação de uma interface dinâmica e funcional utilizando manipulação de DOM.
 
 # 🚀 Funcionalidades
 - **Modos de Tempo**: Alternância entre Foco (25 min), Descanso Curto (5 min) e Descanso Longo (15 min).
